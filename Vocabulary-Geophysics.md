@@ -5,7 +5,7 @@
 
 - crust
 - upper / lower mantle
-- outer / inner clojure
+- outer / inner core
 - Lithosphere / Asthenosphere / Mesosphere
 
     {{1}}
