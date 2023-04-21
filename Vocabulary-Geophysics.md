@@ -35,3 +35,5 @@ Various stages of tectonic activity associated with the Dongwu movement (DM) and
 >geoinformatic
 
 -tessalation
+-triangulation
+-interpolation
