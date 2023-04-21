@@ -1,5 +1,0 @@
-- machine vision
-- hand-eye coordination
-- motion planning algorithm
-- underactuated (fingergripper or so)
-- autonomous system
