@@ -1,5 +1,10 @@
 Vocab:
 - bio-integrated design
-- articulation
+- actuator
+- articulation / highly articulated
+- micromechanical
 - reconfigurable
 - electrodes
+- to contract
+- endoscopy
+- laser pulses
