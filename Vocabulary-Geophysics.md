@@ -38,6 +38,30 @@ Various stages of tectonic activity associated with the Dongwu movement (DM) and
 - bathymetry
   ... messurement of the topography of the sea floor
 
+>Geophysics
+- geyser
+- fumarols 
+- hydrothermal alteration/fluids
+- electrically resistive/ conductive 
+- lava flows 
+- magnitization 
+- subsurface (images,…) 
+- electrical and magnetic properties
+
+>earth magnetic field 
+- shields from/repelling/trapping harmful charged particles 
+- anomaly 
+- athmosphere 
+- Magnetosphere 
+- geomagnetic, geophysics, and heliophysics research
+- tilt of its magnetic axis
+- opposing magnetic polarities/magnetic field lines
+- geodynamo(churning metals act like a massive generator)
+- electric currents
+- superposition of fields
+- solar wind/vast clouds
+- hazardous
+- earth orbit
 
 >geoinformatic
 
