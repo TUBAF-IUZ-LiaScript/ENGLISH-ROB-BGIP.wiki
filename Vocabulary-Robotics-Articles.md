@@ -17,20 +17,14 @@
 - underactuated (fingergripper or so)
 - autonomous system
 
-***
-
-- bio-integrated design
-- articulation
-- reconfigurable
-- electrodes
 
 ***
 - bio-integrated design
-- actuator
-- articulation / highly articulated
+- actuator --> a device that causes a machine or other device to operate.
+- articulation / highly articulated --> the formation of clear and distinct sounds in speech.
 - micromechanical
-- reconfigurable
+- reconfigurable --> To rearrange the elements or settings
 - electrodes
-- to contract
-- endoscopy
+- to contract --> expl.: contracting movement
+- endoscopy --> a procedure in which an instrument is introduced into a body to give a view of its internal parts.
 - laser pulses
