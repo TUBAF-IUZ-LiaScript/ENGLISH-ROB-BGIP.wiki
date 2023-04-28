@@ -44,6 +44,7 @@
 - anomaly 
 - athmosphere 
 - Magnetosphere 
+    
 - geomagnetic, geophysics, and heliophysics research
 - tilt of its magnetic axis
 - opposing magnetic polarities/magnetic field lines
