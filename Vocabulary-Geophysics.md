@@ -1,6 +1,5 @@
 # Vocab for geophysicists
 
-    {{0}}
 ## Structure of the earth 
 ([See also: custom LiaScript](https://liascript.github.io/LiveEditor/?/show/code/H4sIAAAAAAAAA41U24rkNhB9H5h/0DAM9JjxvX3phc0ySfYG0ySQJfsQQiPLZVvbtuRIcjudp7zlKR+Q/9kvyZekZLt7Z3YDibtBQjpVdepydE3+63N+MGpgZlBAZEVMAwSoMo1zeTH/rn76AvDSAn5eNcb0+pnvj+Po1Zp7HHze0Rr0aTkb7mS1Q8PdZOh96Otb6/maPNAjKP3ELbm8cBznGzVo8ww3lxeWo0skAyo4I6uOVpy5irPmjsRutu9w8ZLavyUnKJPCcAHC0JYw64esKmj1YkXWAbFGkZehkaWxlY0kK8cuSh74xz/5xz9IyfXsZ+Dm6CDO/YowOmggrKGinkqhJNuTEoRGCLGekO+WCtMCblbO0Peg/FaOoJwpkIvFnk9Jt8CQs4uM3HU4s2qoKgkVJSkUN4ggqwduGqn7BhRYFmjZtkALe3WvsWridEnmAO8UtYS4FOQ3KcBxkXghVYlBCzAjgCA91nkq+sxihcHdNA323e3CceJ85kjwzsVyBYFlqGXLyylbZP56MCCKQdVP60Wek2///v0v/H+veIdMFwIaMDRFUL04n1JlUsEdafkvAy+XOtkJwFNc5qwkxlETcDURcdfeJpgrdrZDGBfiBJsAburFC2ymfTuPtNPIkVCc5xEZ2FIaSfYCz0xDzYtl8q/JgdNpLkep9rZcpAbZN0ecJK6NvpqpykKDOtiUNHDd4YiO9AD6DhfDGnteSYXMMIEK2yQY6ClrKiS2koOeFLaYvremn4TVQcmpp3uFbkAJaqXkMdn51dC2/unc1QZrymbR+djbm/g+DLwwiPOb6NVsFaRJHvtb6++74gMwo/11mOTpLgqCfHev0L6F3deP0btXvA53b95tH6xgX1D9fISiX4TrsAaQsFWY7Hq5DNyT94PMj8fLFjrU4hdZTQOjStr3ngDjU2Moayakn4VxFiebJM/XcbDJwij0wyCJkizMN3mWpmG+XqebOV+vF/XUfBTQmRMsMVGxAgWqmeIFdlrJAQu/CW4sUZQR6fCZULRFLYiZtH1DVobuUSSVkh2hpIXl5RO2+65mfGrhUoYGB0Gq4+cPmM37zb9cfaoB91jBPEb90IuSJNiEuRfGmzhOoihLr/yKt/B2aqc1mHdzutiKXQ3CRznxA7Yd58Vf/xrvwjAPfINiazEnV1buQs1uMb4Ln728WqIuD5LRYmipOi6kfzwfPOoXK8Xjbtn5+x/dyoIojNIEmxVnQZr6b7ev3SiI8DBcu+/vA/wWOv8AW6cJn6MGAAA=))
 
@@ -60,3 +59,28 @@
 - tessalation
 - triangulation
 - interpolation
+
+# Vocab from geophysics articles
+
+## easy
+- fracture
+- aftershocks
+- magnitude
+- rupture
+- subduction
+- ...-like consistency
+- density
+- geodynamic simulation
+
+## difficult
+- fault (zone): translational, sliding, compressive
+- buoyancy (Auftrieb)
+- mantle convection
+
+## glacier
+ - Digital elevation models 
+   ...3D computer graphic representation of the surface considering heights
+ - proglacial lakes 
+   ... lake formed bythe damming action of a moraine during the retreat of a melting glacier, glacial ice dam or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice
+- bathymetry
+  ... messurement of the topography of the sea floor
