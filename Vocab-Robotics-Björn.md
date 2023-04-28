@@ -31,20 +31,22 @@
 ## Actuators
 
 - actuator
- + a device that causes a machine or other device to operate.
+  + a device that causes a machine or other device to operate.
 - passive degrees of freedom
 - underactuated (fingergripper or so)
 - articulation / highly articulated
- + the possibilities of a device to move in space
+  + the possibilities of a device to move in space
 - micromechanical
 - to contract
- + expl.: contracting movement
+  + expl.: contracting movement
 
 ## Algorithms
 
 - Machine Vision
+  + the ability of a machine to react and deal with external inputs, that  provide information about the surrounding area (especially video cameras)
 - motion planning algorithm
 - reinforced learning
+  + the act of training an AI by rewarding correct and punishing incorrect behavior
 - linear temporal logic
 - hand-eye coordination
 
