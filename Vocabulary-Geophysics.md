@@ -23,7 +23,7 @@
 - plate boundaries
 - intraplate activity (hot spot vulcanism, some caused by tectonic activities -> subduction)
 
-### Various stages of tectonic activity associated with the Dongwu movement (DM) and the associated sedimentary responses in the Sichuan Basin, Southwest China:
+### tectonic activity associated with Dongwu movement and sedimentary responses in Sichuan Basin:
 
 [[https://www.researchgate.net/publication/346463051/figure/fig5/AS:963144897798145@1606643046242/Model-of-the-evolution-of-the-four-stage-tectonic-activities-of-the-DM-as-influenced-by.png]]
 
