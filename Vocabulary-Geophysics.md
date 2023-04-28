@@ -44,6 +44,8 @@
 ## earth magnetic field 
 - shields from/repelling/trapping harmful charged particles 
 - anomaly 
+  + something different from the ordinary
+  + "There's an anomaly in magnetic field of the earth."
 - athmosphere 
 - Magnetosphere 
 - geomagnetic, geophysics, and heliophysics research
