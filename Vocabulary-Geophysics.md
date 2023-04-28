@@ -81,7 +81,7 @@
 - buoyancy (Auftrieb)
 - mantle convection
 
-## GIS
+## GIS/glacier
  - Digital elevation models 
    + 3D computer graphic representation of the surface considering heights
  - proglacial lakes 
