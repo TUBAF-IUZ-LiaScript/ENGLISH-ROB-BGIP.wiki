@@ -36,6 +36,7 @@
   - hydrothermal alteration/fluids
   - electrically resistive/ conductive 
   - lava flows 
+    + it's a flow of lava, what did you expect?
   - magnitization 
   - subsurface (images,…) 
   - electrical and magnetic properties
