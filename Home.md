@@ -8,6 +8,6 @@ This page is curated by the Students of the ROB-BGIP English course and Dr. Mark
 ***
 
 If you want you can add your names here:
-
+Dr. Jacob ([Mark Jacob](https://github.com/markjjacob))
 Björn Schnabel ([Kerbaltec Solutions](https://github.com/Kerbaltec-Solutions))
 
