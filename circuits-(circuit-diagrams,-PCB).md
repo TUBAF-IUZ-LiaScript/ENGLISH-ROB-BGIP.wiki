@@ -4,5 +4,5 @@ PCB: printed circuit board
 
 laminated sandwich structure of conductive and insulating layers, fixing an electrically connecting the components
 
-picture and description
+source:
 https://en.wikipedia.org/wiki/Printed_circuit_board
