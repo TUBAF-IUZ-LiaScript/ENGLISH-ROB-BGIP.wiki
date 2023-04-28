@@ -32,6 +32,7 @@
 ## Geophysics
 - geyser
 - fumarols 
+ + opening near a volcano where steam/gas is leaking
 - hydrothermal alteration/fluids
 - electrically resistive/ conductive 
 - lava flows 
@@ -44,7 +45,6 @@
 - anomaly 
 - athmosphere 
 - Magnetosphere 
-    
 - geomagnetic, geophysics, and heliophysics research
 - tilt of its magnetic axis
 - opposing magnetic polarities/magnetic field lines
