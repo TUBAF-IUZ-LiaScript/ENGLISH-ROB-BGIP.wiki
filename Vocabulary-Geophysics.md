@@ -45,7 +45,7 @@
 - shields from/repelling/trapping harmful charged particles 
 - anomaly 
   + something different from the ordinary
-  + "There's an anomaly in magnetic field of the earth."
+  + "There's an anomaly in the magnetic field of the earth."
 - athmosphere 
 - Magnetosphere 
 - geomagnetic, geophysics, and heliophysics research
@@ -71,6 +71,8 @@
 ## easy
 - fracture
 - aftershocks
+  + short earthquakes of small magnitude following a bigger "main" earthquake
+  + "Aftershocks were occuring twenty minutes after the earthquake."
 - magnitude
 - rupture
 - subduction
