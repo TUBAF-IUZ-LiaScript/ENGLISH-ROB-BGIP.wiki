@@ -102,4 +102,5 @@ Interpolation: Interpolation is the process of estimating values between known d
 
 # Sources
 
+- Image Tectonic Activities: https://www.researchgate.net/publication/346463051/figure/fig5/AS:963144897798145@1606643046242/Model-of-the-evolution-of-the-four-stage-tectonic-activities-of-the-DM-as-influenced-by.png
 - Image Magnetosphere: https://www.researchgate.net/profile/Chao-Xiong-6/publication/305271096/figure/fig1/AS:385109879476224@1468828758543/Schematic-illustration-of-magnetospheric-current-systems-contributing-to-the-near-Earth.png
