@@ -42,8 +42,10 @@
     +  conductive: o=1/⍴
   - lava flows 
     + it's a flow of lava, what did you expect?
-  - magnitization 
+  - magnetization 
+    + Physical quantity that describes the magnetic state of a material.
   - subsurface (images,…) 
+    + Everything under the earth's surface 
   - electrical and magnetic properties
 
 ## earth magnetic field 
