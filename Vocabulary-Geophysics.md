@@ -33,13 +33,14 @@
   - fumarols 
     + opening near a volcano where steam/gas is leaking
   - hydrothermal alteration/fluids
-    + Hydrothermal fluids are accumulations of water in rocks that are liquid at temperatures above 100 degrees due to                                   pressure.
-    Hydrothermal alteration is the chemical and mineralogical alteration of rocks under the influence of hydrothermal                      fluids.
+    + Hydrothermal fluids are accumulations of water in rocks that are liquid at temperatures above 100 degrees due to pressure.
+    Hydrothermal alteration is the chemical and mineralogical alteration of rocks under the influence of hydrothermal fluids.
   - electrically resistive/ conductive 
-    +  resistive:⍴ = U/I = R*A/l 
+    +  resistive:⍴ = U/I = R*A/L 
     +  conductive: o=1/⍴
   - lava flows 
-    + it's a flow of lava, what did you expect?
+    + ejected from volcanic activities
+    + called lava as soon as it reaches the surface (is called magma below the surface)
   - magnetization 
     + Physical quantity that describes the magnetic state of a material.
   - subsurface (images,…) 
