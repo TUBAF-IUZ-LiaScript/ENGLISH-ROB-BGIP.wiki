@@ -19,7 +19,7 @@
 
 ### different kinds of volcanic activities
 
-- plate boundaries
+- at plate boundaries
 - intraplate activity (hot spot vulcanism, some caused by tectonic activities -> subduction)
 
 ### tectonic activity associated with Dongwu movement and sedimentary responses in Sichuan Basin:
@@ -93,12 +93,17 @@
   + capturing datasets through physical surveying techniques
   + obtains extremly accurate results, but is more time consuming and costly
 
-- Tessellation: Tessellation refers to the repeated pattern of shapes or tiles that completely cover a surface without any gaps or overlaps. These patterns can be found in art, architecture, and mathematics, among other fields.
+- Tessellation
+  + repeated pattern of shapes or tiles that completely cover a surface without any gaps or overlaps
 
-- Triangulation: Triangulation is the process of dividing a surface or region into triangles. This technique is commonly used in computer graphics, surveying, and navigation, among other applications.
+- Triangulation
+  + process of dividing a surface into triangles 
+  + commonly used in computer graphics, surveying, and navigation
 
-- Interpolation: Interpolation is the process of estimating values between known data points. In other words, given a set of data points, interpolation allows us to find the value of a function at any point between those data points. This technique is widely used in mathematics, science, and engineering, among other fields.
-***
+- Interpolation
+  + estimating values between known data points
+  + can predict unknown data based of known measurements
+  + widely used in mathematics, science and engineering
 
 # Vocab from geophysics articles
 
