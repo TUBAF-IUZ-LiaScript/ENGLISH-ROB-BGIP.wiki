@@ -60,8 +60,11 @@
   + based on the geodynamo = churning metals acting like a massive generator
   ![Schematic-illustration-of-magnetospheric-current-systems-contributing-to-the-near-Earth](https://user-images.githubusercontent.com/130297252/235129206-ecb0093c-f859-423a-a638-4b2cfdb26d60.png)
 - geomagnetic, geophysics, and heliophysics research
-- tilt of its magnetic axis
-- opposing magnetic polarities/magnetic field lines
+- magnetic polarities
+  + north and south pole of a magnet
+  + like poles repel, different poles attract each other
+- magnetic field lines
+  + closed lines indicating the geometry of a magnetic field
 - geodynamo(churning metals act like a massive generator)
 - electric currents
 - superposition of fields
