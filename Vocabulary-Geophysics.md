@@ -45,8 +45,6 @@
     + Physical quantity that describes the magnetic state of a material.
   - subsurface (images,…) 
     + Everything under the earth's surface 
-  - electrical and magnetic properties
-
 
 ## earth's magnetic field 
 - shields from/repels/traps harmful charged particles 
