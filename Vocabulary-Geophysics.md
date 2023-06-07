@@ -58,11 +58,11 @@
     + dense body of ice moving down mountains under their own weight
     + largest reservor of fresh water on the earth
   - proglacial lakes 
-   + lake formed bythe damming action of a moraine during the retreat of a melting glacier, glacial ice dam or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice
- - bathymetry
-   + messurement of the topography of the sea floor 
+    + lake formed bythe damming action of a moraine during the retreat of a melting glacier, glacial ice dam or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice
+  - bathymetry
+    + messurement of the topography of the sea floor 
 
-## earth magnetic field 
+## earth's magnetic field 
 - shields from/repelling/trapping harmful charged particles 
 - anomaly 
   + something different from the ordinary
@@ -75,9 +75,11 @@
   + based on the geodynamo = churning metals acting like a massive generator
   ![Schematic-illustration-of-magnetospheric-current-systems-contributing-to-the-near-Earth](https://user-images.githubusercontent.com/130297252/235129206-ecb0093c-f859-423a-a638-4b2cfdb26d60.png)
 - geomagnetic, geophysics, and heliophysics research
-- tilt of its magnetic axis
-- opposing magnetic polarities/magnetic field lines
-- geodynamo(churning metals act like a massive generator)
+- magnetic polarities
+  + the two poles of a magnet: north and south
+  + different poles attract each other, while like poles repel
+- magnetic field lines
+  + closed lines indicating the geometry of a magnetic field
 - electric currents
 - superposition of fields
 - solar wind/vast clouds
@@ -86,11 +88,16 @@
 
 ## geoinformatic
 
-Tessellation: Tessellation refers to the repeated pattern of shapes or tiles that completely cover a surface without any gaps or overlaps. These patterns can be found in art, architecture, and mathematics, among other fields.
+- Tessellation 
+  + repeated pattern of shapes or tiles that completely cover a surface without any gaps or overlaps
 
-Triangulation: Triangulation is the process of dividing a surface or region into triangles. This technique is commonly used in computer graphics, surveying, and navigation, among other applications.
+- Triangulation 
+  + process of dividing a surface into triangles
+  + commonly used in computer graphics, surveying and navigation
 
-Interpolation: Interpolation is the process of estimating values between known data points. In other words, given a set of data points, interpolation allows us to find the value of a function at any point between those data points. This technique is widely used in mathematics, science, and engineering, among other fields.
+- Interpolation
+  + estimating values between known data points 
+  + allows us to estimate data at any point between two measurements
 
 ***
 
