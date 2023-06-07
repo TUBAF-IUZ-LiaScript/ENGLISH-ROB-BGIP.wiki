@@ -65,11 +65,13 @@
   + like poles repel, different poles attract each other
 - magnetic field lines
   + closed lines indicating the geometry of a magnetic field
-- geodynamo(churning metals act like a massive generator)
 - electric currents
 - superposition of fields
+  + the net response of multiple overlapping fields equals the sum of said fields
 - solar wind/vast clouds
-- hazardous
+- hazard
+  + potential source of harm
+  + synomyms: risk, endangerment, threat, menace
 - earths orbit
 
 
