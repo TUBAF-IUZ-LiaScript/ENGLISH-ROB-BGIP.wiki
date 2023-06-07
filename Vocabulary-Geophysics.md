@@ -10,12 +10,27 @@
 
 ## volcanic / tectonic activities
 
-### plate tectonic
+#### plate tectonics
 
 - continental drift
-- divergent plates (mid-oceanic ridge)
-- convergent plates (subduction & orogenesis / orogeny)
-- transform plates (San Andreas fault)
+  - earths continents "drifting" across the ocean bed
+  - caused by mantle convections
+  - a controversial theory which was only accepted in the 1960s
+
+- divergent plate boundarys
+  + tectonic plates, which are moving away from each other
+  + continental rifts or mid-oceanic ridges are created 
+  + new lithosphere is created 
+
+- convergent boundarys (subduction & orogenesis / orogeny)
+  + tectonic plates colliding, with one sliding beneath the other one --> subduction
+  + a hotspot for earthquakes due to mechanical tensions during subduction
+  + can lead to vulcanism, earthquakes and orogenesis (mountain building)
+
+- transform faults (San Andreas fault)
+  + two tectonic plates moving past each other
+  + no lithosphere is created or destroyed
+  + examples: San Andreas Fault, North Anatolian Fault 
 
 ### different kinds of volcanic activities
 
@@ -132,3 +147,4 @@
 
 - Image Tectonic Activities: https://www.researchgate.net/publication/346463051/figure/fig5/AS:963144897798145@1606643046242/Model-of-the-evolution-of-the-four-stage-tectonic-activities-of-the-DM-as-influenced-by.png
 - Image Magnetosphere: https://www.researchgate.net/profile/Chao-Xiong-6/publication/305271096/figure/fig1/AS:385109879476224@1468828758543/Schematic-illustration-of-magnetospheric-current-systems-contributing-to-the-near-Earth.png
+
