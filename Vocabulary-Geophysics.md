@@ -30,9 +30,12 @@
 ([See also: custom LiaScript](https://liascript.github.io/LiveEditor/?/show/code/H4sIAAAAAAAAA3VW227bOBB9D5B/YBFgNzEs0XacK9DNBk3iBmgXwbppN1ssDFqiJMYSyXIou+7X76EsOUkvfrFIzQzPnDkz1B6bSJM7YQuVMKUz4yrhldGM1uRlRWx/cjs92N3Z3fmD3VbWOC+0Z+yjScT8fHeH4be78+rzf/uF9/ac83E8t/G8NDlZ4+PEVDyqxx8fv34oBif5Pb8fZderL9mn67tbftn9vOGns7V9PEuOvk2vOQ2PBwP+SZRUXHtRDsY3Kh8No2H8aPMGyd4eeyNSQd6JkqXCi92dOI5hb9hCm5VmgphgycZEnrPEaC+UJtYzWaYSJcpen/VKmeOBpSapKwmDJmuYJtJppXPmC8l6X2qkq/w6OKQKdgQratzBQHAJz0tR1jI8eKlrJ3t4FDplM2CRjgplZ8xkYDdVS5XWAG2FS2RJYbeEZcxCWq03e82cLJvYwRU4hH/mS03o3JnaEitMmbKV8gVcyMrEM2+aiI1ReIjmgmQaXpsaZ1KfUZ0UgSFQE5aVAkaE7QMUeZxPG/Ar4aULsC4u2uoSyrtareJCiuU6Fop7mRRaJaKM8tIQCbfmSVeXplBvJdJRoRjALg1DNReBWjE3tWdbW0ByS7nGm/Pg9eri88dg/nTqGuZ1PJd8Ygvh6n+W+tNDp4QrlSvEZbKUy00NK5PKku1fXb8/4N1bnJCJRG7fTd/Dv8cOr1DxytZIlbVNQODKgoWtJFCj3lPwILdecN1agUnpHPTFjGNmKV0pQirMzB9REAq2OKMyulyHWIJZ1EV6MG+M7gcnsCCdUWkwrQz51p6hdCAPLcnSTRqIYJ1J6wQV7UEkSmasEpYAaMuV1HEVr9RCWZkqERuX87DqmJhtU5k1XBw00mu6uCk1WHtZ7ZAk1Frk0EMM3BwIMlVKfiecoIVcqugvU6mFqbmt56XadAUfHZ+OhuPxYMgzlUNV4W/IL6fno7Ojo8H4cDQ+G5wMBqd/wuhkfHw0HJ0Nz046lNF1hzJ6H1BGgBUdXv2wHQSO7b+lKBV5lbTbJovQvRFonEPdaWx1/lKP2uC926iyjw7Dnkd3M+V/p1adv9AVdRIFIrj/RKOXZN68fUhvTx9uv9foO6Bhk6AzzNWrdxNqRNgWly0hF9T6pfyaGZEI5386pLupmysKRf6x2uHEWXNie1SWgQMdms/L3Dgl6RyTQGhqRnsI2mfFOnWb49Z9BjJ0KoJhn0mfxJ1O3k1e6kRGEsJsIsSW6hgrrkUYKCbLpQmoOSkv6VfW8ffWQWXEVSVyydMyn81rKhaqLGe0inOVdeROSjMHe3cG0REutN60ubtwdd1Nm7TJove7SShSWImlyp/fc8HKWAxCD5P5uhn+91qF1RS0SGKXyrEbgxHK9u+nlzdN3ERoZpW2wIvJW2Cgsu0lEaZ8CykM5UqixyNoCeNHJEntRLIOIUZjfsJWxpXpCmIMKQF00GiYS04FxBBAF7urHsk83FkbMbb5dZubgaO9M+XzrZog+Ha9uW9elE8LEnFuljxVrtFhSJoXEkVDljxMpFq3zU3cGjT6mq9wNc0UzXJLB60ugP5JF4JIho8ADdKbb4EqzKThgCsSHLf86PiEJ0Me8RSj/W4a/SuVXxjn5AJK4IgafXu+Ez4ALr6+Ho+Pf8O9XOJafj0cDA7ahkSAnzfkzf3MPozow+rD5cH/kI9fBu8IAAA=))
 
   - GPS (Global Positioning System)
-  - Cadastral Data
+    + space-based navigation system
+    + can pinpoint three dimensional position to meter-level accuracy
+  - Cadastral Data/cadastre
+    + contains official and legal documentation of certain properties of individual pieces of land (area, height level, ownership, etc.)
   - DEM (Digital Elevation Model)
-    + 3D computer graphics representation of elevation data
+    + 3D computer graphic representation of the surface considering heights
     + can be used for creating relief maps
 ## Geophysics
   - geyser
@@ -40,8 +43,7 @@
   - fumarols 
     + opening near a volcano where steam/gas is leaking
   - hydrothermal alteration/fluids
-    + Hydrothermal fluids are accumulations of water in rocks that are liquid at temperatures above 100 degrees due to                                   pressure.
-    Hydrothermal alteration is the chemical and mineralogical alteration of rocks under the influence of hydrothermal                      fluids.
+    + Hydrothermal fluids are accumulations of water in rocks that are liquid at temperatures above 100 degrees due to pressure. Hydrothermal alteration is the chemical and mineralogical alteration of rocks under the influence of hydrothermal fluids.
   - electrically resistive/ conductive 
     +  resistive:⍴ = U/I = R*A/l 
     +  conductive: o=1/⍴
@@ -52,6 +54,13 @@
   - subsurface (images,…) 
     + Everything under the earth's surface 
   - electrical and magnetic properties
+  - glacier
+    + dense body of ice moving down mountains under their own weight
+    + largest reservor of fresh water on the earth
+  - proglacial lakes 
+   + lake formed bythe damming action of a moraine during the retreat of a melting glacier, glacial ice dam or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice
+ - bathymetry
+   + messurement of the topography of the sea floor 
 
 ## earth magnetic field 
 - shields from/repelling/trapping harmful charged particles 
@@ -103,14 +112,6 @@ Interpolation: Interpolation is the process of estimating values between known d
 - fault (zone): translational, sliding, compressive
 - buoyancy (Auftrieb)
 - mantle convection
-
-## GIS/glacier
- - Digital elevation models 
-   + 3D computer graphic representation of the surface considering heights
- - proglacial lakes 
-   + lake formed bythe damming action of a moraine during the retreat of a melting glacier, glacial ice dam or by meltwater trapped against an ice sheet due to isostatic depression of the crust around the ice
- - bathymetry
-   + messurement of the topography of the sea floor 
 
 # Sources
 
