@@ -67,7 +67,7 @@
   + something different from the ordinary
   + "There's an anomaly in the magnetic field of the earth."
 - atmosphere
-  + envelope of gases around a planet
+  + envelope of gases surrounding a planet
   + being held together by gravitational field
 - magnetosphere 
   + magnetic field of earth
