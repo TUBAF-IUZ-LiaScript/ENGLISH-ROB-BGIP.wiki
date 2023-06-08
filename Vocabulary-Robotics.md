@@ -10,6 +10,7 @@
 ## IDEs
 
 - compilers
+  + Is a computer program that translates computer code written in one programming language (the source language) into another language (the target language). [https://en.wikipedia.org/wiki/Compiler]
 - languages
 - linkers
 - syntax (-highlighting)
@@ -48,23 +49,27 @@
 - Machine Vision
   + the ability of a machine to react and deal with external inputs, that  provide information about the surrounding area (especially video cameras)
 - motion planning algorithm
-- reinforced learning
-  + the act of training an AI by rewarding correct and punishing incorrect behavior
+- reinforcement learning
+  + Is a form of training an AI by rewarding correct and punishing incorrect behavior
 - linear temporal logic
+  + In logic, temporal logic is any system of rules and symbolism for representing, and reasoning about, propositions qualified in terms of time (for example, "I am always hungry", "I will eventually be hungry", or "I will be hungry until I eat something") [https://en.wikipedia.org/wiki/Temporal_logic]
 - hand-eye coordination
 
 ## Other
 
 - end-of-arm tool
+  + Is a device that can be installed on a robotic arm or wrist, and typically defines what the robot is used for.
 - autonomous system
-  + A system, that is able to operate under different conditions by adapting to them on its own
+  + Is a system, that is able to operate under different conditions by adapting to them on its own.
 - bio-integrated design
 - reconfigurable
- + The capability of a system to be adapted to different circumstances
-- electrodes
+  + Is the capability of a system to be adapted to different circumstances.
+- electrode
+  + Is an electrical conductor used to make contact with a nonmetallic part of an electric circuit (e.g. a semiconductor, an electrolyte, a vacuum or air). [https://en.wikipedia.org/wiki/Electrode]
 - endoscopy
- + a procedure in which an instrument is introduced into a body to give a view of its internal parts.
+  + Is a procedure in which an instrument is introduced into a body to give a view of its internal parts.
 - laser pulses
+  + light amplification by stimulated emission of radiation, emitted in pulses to help for example with machining through impoving the efficiency with which the energy is delivered
 
 # Sources
 
