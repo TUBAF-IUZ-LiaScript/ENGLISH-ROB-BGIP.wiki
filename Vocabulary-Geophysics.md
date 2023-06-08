@@ -66,8 +66,10 @@
 - anomaly 
   + something different from the ordinary
   + "There's an anomaly in the magnetic field of the earth."
-- atmosphere 
-- Magnetosphere 
+- atmosphere
+  + envelope of gases around a planet
+  + being held together by gravitational field
+- magnetosphere 
   + magnetic field of earth
   + shields from harmful charged particles of the sun 
   + it is a superposition of magnetic fields 
