@@ -17,12 +17,12 @@
   - caused by mantle convections
   - a controversial theory which was only accepted in the 1960s
 
-- divergent plate boundarys
+- divergent plate boundaries
   + tectonic plates, which are moving away from each other
   + continental rifts or mid-oceanic ridges are created 
   + new lithosphere is created 
 
-- convergent boundarys (subduction & orogenesis / orogeny)
+- convergent boundaries (subduction & orogenesis / orogeny)
   + tectonic plates colliding, with one sliding beneath the other one --> subduction
   + a hotspot for earthquakes due to mechanical tensions during subduction
   + can lead to vulcanism, earthquakes and orogenesis (mountain building)
