@@ -13,6 +13,7 @@
   + Is a computer program that translates computer code written in one programming language (the source language) into another language (the target language). [https://en.wikipedia.org/wiki/Compiler]
 - languages
 - linkers
+  + computer system program that takes one or more object files and combines them into a single executable file
 - syntax (-highlighting)
 
 ## Further topics
@@ -36,7 +37,8 @@
 
 - actuator
  + a device that causes a machine or other device to operate.
-- passive degrees of freedom
+- degrees of freedom
+  + the number of inependent variables that define the possible positions of an object
 - underactuated (fingergripper or so)
 - articulation / highly articulated
  + the possibilities of a device to move in space
@@ -49,11 +51,13 @@
 - Machine Vision
   + the ability of a machine to react and deal with external inputs, that  provide information about the surrounding area (especially video cameras)
 - motion planning algorithm
+  + finds a sequence of valid configurations that moves an object from a source to a destination
 - reinforcement learning
   + Is a form of training an AI by rewarding correct and punishing incorrect behavior
 - linear temporal logic
   + In logic, temporal logic is any system of rules and symbolism for representing, and reasoning about, propositions qualified in terms of time (for example, "I am always hungry", "I will eventually be hungry", or "I will be hungry until I eat something") [https://en.wikipedia.org/wiki/Temporal_logic]
 - hand-eye coordination
+  + the processing of visual input to guide reaching and grasping
 
 ## Other
 
