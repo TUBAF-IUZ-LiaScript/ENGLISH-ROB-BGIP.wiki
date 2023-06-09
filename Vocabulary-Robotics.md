@@ -12,6 +12,7 @@
 - compilers
   + Is a computer program that translates computer code written in one programming language (the source language) into another language (the target language). [https://en.wikipedia.org/wiki/Compiler]
 - languages
+  + a (programming) language is a set of rules and features which define the characteristics of the language, most of the languages have a unique sytax
 - linkers
   + computer system program that takes one or more object files and combines them into a single executable file
 - syntax (-highlighting)
