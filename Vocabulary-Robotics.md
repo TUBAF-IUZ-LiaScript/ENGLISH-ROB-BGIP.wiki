@@ -16,6 +16,7 @@
 - linkers
   + computer system program that takes one or more object files and combines them into a single executable file
 - syntax (-highlighting)
+  + is the 
 
 ## Further topics
 
