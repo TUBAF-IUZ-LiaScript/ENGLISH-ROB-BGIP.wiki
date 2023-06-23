@@ -61,8 +61,7 @@
   - subsurface (images,…) 
     + Everything under the earth's surface 
 
-## earth's magnetic field 
-- shields from/repels/traps harmful charged particles 
+## earth's magnetic field  
 - anomaly 
   + something different from the ordinary
   + "There's an anomaly in the magnetic field of the earth."
@@ -78,7 +77,7 @@
 - geomagnetic, geophysics, and heliophysics research
 - magnetic polarities
   + north and south pole of a magnet
-  + like poles repel, different poles attract each other
+  + same poles repell, different poles attract each other
 - magnetic field lines
   + closed lines indicating the geometry of a magnetic field
 - electric currents
