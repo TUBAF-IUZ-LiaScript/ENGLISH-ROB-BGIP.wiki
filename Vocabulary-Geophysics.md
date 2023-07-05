@@ -3,11 +3,6 @@
 ## Structure of the earth 
 ([See also: custom LiaScript](https://liascript.github.io/LiveEditor/?/show/code/H4sIAAAAAAAAA41U24rkNhB9H5h/0DAM9JjxvX3phc0ySfYG0ySQJfsQQiPLZVvbtuRIcjudp7zlKR+Q/9kvyZekZLt7Z3YDibtBQjpVdepydE3+63N+MGpgZlBAZEVMAwSoMo1zeTH/rn76AvDSAn5eNcb0+pnvj+Po1Zp7HHze0Rr0aTkb7mS1Q8PdZOh96Otb6/maPNAjKP3ELbm8cBznGzVo8ww3lxeWo0skAyo4I6uOVpy5irPmjsRutu9w8ZLavyUnKJPCcAHC0JYw64esKmj1YkXWAbFGkZehkaWxlY0kK8cuSh74xz/5xz9IyfXsZ+Dm6CDO/YowOmggrKGinkqhJNuTEoRGCLGekO+WCtMCblbO0Peg/FaOoJwpkIvFnk9Jt8CQs4uM3HU4s2qoKgkVJSkUN4ggqwduGqn7BhRYFmjZtkALe3WvsWridEnmAO8UtYS4FOQ3KcBxkXghVYlBCzAjgCA91nkq+sxihcHdNA323e3CceJ85kjwzsVyBYFlqGXLyylbZP56MCCKQdVP60Wek2///v0v/H+veIdMFwIaMDRFUL04n1JlUsEdafkvAy+XOtkJwFNc5qwkxlETcDURcdfeJpgrdrZDGBfiBJsAburFC2ymfTuPtNPIkVCc5xEZ2FIaSfYCz0xDzYtl8q/JgdNpLkep9rZcpAbZN0ecJK6NvpqpykKDOtiUNHDd4YiO9AD6DhfDGnteSYXMMIEK2yQY6ClrKiS2koOeFLaYvremn4TVQcmpp3uFbkAJaqXkMdn51dC2/unc1QZrymbR+djbm/g+DLwwiPOb6NVsFaRJHvtb6++74gMwo/11mOTpLgqCfHev0L6F3deP0btXvA53b95tH6xgX1D9fISiX4TrsAaQsFWY7Hq5DNyT94PMj8fLFjrU4hdZTQOjStr3ngDjU2Moayakn4VxFiebJM/XcbDJwij0wyCJkizMN3mWpmG+XqebOV+vF/XUfBTQmRMsMVGxAgWqmeIFdlrJAQu/CW4sUZQR6fCZULRFLYiZtH1DVobuUSSVkh2hpIXl5RO2+65mfGrhUoYGB0Gq4+cPmM37zb9cfaoB91jBPEb90IuSJNiEuRfGmzhOoihLr/yKt/B2aqc1mHdzutiKXQ3CRznxA7Yd58Vf/xrvwjAPfINiazEnV1buQs1uMb4Ln728WqIuD5LRYmipOi6kfzwfPOoXK8Xjbtn5+x/dyoIojNIEmxVnQZr6b7ev3SiI8DBcu+/vA/wWOv8AW6cJn6MGAAA=))
 
-- crust
-- upper / lower mantle
-- outer / inner core
-- Lithosphere / Asthenosphere / Mesosphere
-
 ## volcanic / tectonic activities
 
 #### plate tectonics
@@ -31,11 +26,6 @@
   + two tectonic plates moving past each other
   + no lithosphere is created or destroyed
   + examples: San Andreas Fault, North Anatolian Fault 
-
-### different kinds of volcanic activities
-
-- at plate boundaries
-- intraplate activity (hot spot vulcanism, some caused by tectonic activities -> subduction)
 
 ### tectonic activity associated with Dongwu movement and sedimentary responses in Sichuan Basin:
 
@@ -74,7 +64,6 @@
   + it is a superposition of magnetic fields 
   + based on the geodynamo = churning metals acting like a massive generator
   ![Schematic-illustration-of-magnetospheric-current-systems-contributing-to-the-near-Earth](https://user-images.githubusercontent.com/130297252/235129206-ecb0093c-f859-423a-a638-4b2cfdb26d60.png)
-- geomagnetic, geophysics, and heliophysics research
 - magnetic polarities
   + north and south pole of a magnet
   + same poles repell, different poles attract each other
@@ -87,7 +76,7 @@
 - hazard
   + potential source of harm
   + synomyms: risk, endangerment, threat, menace
-- earths orbit
+- earth's orbit
   + shape in which the earth circles the sun
 
 
@@ -122,7 +111,6 @@
 # Vocab from geophysics articles
 
 ## easy
-- fracture
 - aftershocks
   + short earthquakes of small magnitude following a bigger "main" earthquake
   + "Aftershocks were occuring twenty minutes after the earthquake."
@@ -132,14 +120,10 @@
   + Surface rupture occurs when movement on a fault deep within the earth breaks through to the surface
 - subduction
   + Subduction occurs when an oceanic plate runs into a continental plate and slides beneath it.
-
-- consistency/consistence/texture
-  + something that always behaves the same is consistent
 - density
 - geodynamic simulation
 
 ## difficult
-- fault (zone): translational, sliding, compressive
 - buoyancy (Auftrieb)
 - mantle convection
   + process by which the excess heat in the Earths deep interior is transferred to its surface through the fluid like motions of the rocks in the mantle
